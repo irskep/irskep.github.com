@@ -41,11 +41,9 @@ FEED_ALL_RSS = "feeds/all.rss.xml"
 HEADER_LINKS = [
     ("Email", "mailto:randos@steve.steveasleep.com"),
     ("GitHub", "https://github.com/irskep"),
+    ("Bluesky", "https://bsky.app/profile/irskep.bsky.social"),
+    ("Mastodon", "https://mastodon.gamedev.place/@irskep"),
     ("YouTube", "https://www.youtube.com/channel/UC0lx9IhbHiM5XTcdISqttWQ"),
-    ("Bandcamp", "https://slamjamsen.bandcamp.com"),
-    ("itch.io", "https://irskep.itch.io"),
-    # ('Twitter', 'https://twitter.com/irskep'),
-    # ('last.fm', 'https://www.last.fm/user/irskep'),
 ]
 
 Project = namedtuple("Project", ("name", "desc", "img"))
